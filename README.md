@@ -114,3 +114,5 @@ Windows 10·11, Chrome 120 이상과 .NET Framework 4.5 이상을 권장합니�
 - **이전 도우미를 쓰고 있어요.** 0.3.1 사용자는 기존 폴더를 백업하고 설치 도우미 2번으로 준비한 switcher 폴더 안의 파일을 기존 도우미 폴더에 덮어쓴 뒤 Chrome에서 해당 확장을 새로고침하세요. 중복 등록하지 마세요.
 
 라이브 새 탭 1.5.3 · 상단 주간/달빛 1.1.0 · 전환 도우미 0.4.0 · Windows 설치 도우미 1.0.0
+
+[배포 절차와 다운로드 파일 검증 방법](https://github.com/lmg3111977/cloudhill-chrome/blob/main/RELEASE.md)
