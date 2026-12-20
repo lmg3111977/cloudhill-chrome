@@ -14,7 +14,7 @@ Windows용 Chrome에서 새 탭을 열면 풍차가 돌고 호수에 빛이 번�
 | 새 탭과 상단 테마 자동 전환 | 라이브 새 탭 + [Windows 도우미](https://github.com/lmg3111977/cloudhill-chrome/releases/download/v1.5.3/Cloudhill-Setup.exe) | 1~5번 순서대로 |
 | 고정 상단 테마만 | Windows 도우미 | 3번 또는 4번 중 하나만 등록 |
 
-Windows 10·11, Chrome 120 이상과 .NET Framework 4.5 이상을 권장합니다. 도우미는 약 224KB의 서명되지 않은 실행 파일입니다. Windows에서 경고가 나타날 수 있습니다. [SHA-256 확인 파일](https://github.com/lmg3111977/cloudhill-chrome/releases/download/v1.5.3/SHA256SUMS.txt)과 다운로드 출처를 확인하세요.
+Windows 10·11, Chrome 120 이상과 .NET Framework 4.5 이상을 권장합니다. 도우미는 약 309KB의 서명되지 않은 실행 파일입니다. Windows에서 경고가 나타날 수 있습니다. [SHA-256 확인 파일](https://github.com/lmg3111977/cloudhill-chrome/releases/download/v1.5.3/SHA256SUMS.txt)과 다운로드 출처를 확인하세요.
 
 ## 02 · 처음 설치하기
 
@@ -84,6 +84,10 @@ Windows 10·11, Chrome 120 이상과 .NET Framework 4.5 이상을 권장합니�
 - **풍경만 보기** · 오른쪽 위 버튼으로 검색창과 바로가기를 잠시 숨깁니다. Esc로 돌아옵니다.
 
 ## 05 · 그림을 구성하는 에셋
+
+![설치 도우미와 테마 관리 화면의 호숫가 마을 배너](img/banner.png)
+
+**설치 화면의 풍경**은 기존 낮 배경을 참고해 이미지 모델로 새로 그린 648×216 픽셀 배너입니다. 설치 도우미와 Chrome 관리 창에 같은 그림을 사용했습니다.
 
 구름언덕 마을의 640×360 픽셀 아트에서 가져온 실제 레이어입니다. 투명한 부분은 다른 그림과 겹쳐지는 영역입니다.
 
