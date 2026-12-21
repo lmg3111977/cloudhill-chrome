@@ -8,7 +8,7 @@ Windows용 Chrome에서 새 탭을 열면 풍차가 돌고 호수에 빛이 번�
 
 ## 01 · 어떤 구성으로 시작할까요?
 
-**스토어 승인 전에는 아래 ZIP으로 라이브 새 탭을 먼저 사용하세요.** 심사 중인 항목은 스토어 링크가 열리지 않을 수 있습니다. 상단 자동 전환은 주간·달빛 두 테마가 모두 공개된 후에 사용할 수 있습니다.
+**[Chrome에 라이브 새 탭 추가하기](https://chromewebstore.google.com/detail/ankhdgdlojiojibojknkopfbhlbkeaff)** → Chrome에 추가 → 확장 프로그램 추가 → 새 탭 열기. 개발자 모드나 EXE 없이 바로 시작할 수 있습니다.
 
 | 원하는 모습 | 스토어에서 추가할 항목 |
 | --- | --- |
@@ -16,7 +16,7 @@ Windows용 Chrome에서 새 탭을 열면 풍차가 돌고 호수에 빛이 번�
 | 고정 상단 테마만 | [주간](https://chromewebstore.google.com/detail/hpgmbkgkmknndgbflfgaoaefgafplolk) 또는 [달빛](https://chromewebstore.google.com/detail/eejfdlnjcoaedkejmmaonfmagdjobkme) 중 하나 |
 | 새 탭과 상단 자동 전환 | 라이브 새 탭과 두 테마를 아래 순서로 추가 |
 
-**수동 설치** · [라이브 새 탭 ZIP](https://github.com/lmg3111977/cloudhill-chrome/releases/download/v1.6.0/Cloudhill-Live.zip)을 보관할 폴더에 풀고 `chrome://extensions`에서 개발자 모드 → 압축해제된 확장 프로그램 로드 → `manifest.json`이 바로 보이는 폴더를 선택하세요. ZIP과 스토어판은 둘 중 하나만 설치합니다. 압축을 푼 폴더는 사용 중에 이동하거나 삭제하지 마세요.
+**스토어를 사용할 수 없는 경우에만 수동 설치** · [라이브 새 탭 ZIP](https://github.com/lmg3111977/cloudhill-chrome/releases/download/v1.6.0/Cloudhill-Live.zip)을 보관할 폴더에 풀고 `chrome://extensions`에서 개발자 모드 → 압축해제된 확장 프로그램 로드 → `manifest.json`이 바로 보이는 폴더를 선택하세요. ZIP과 스토어판은 확장 ID가 달라 기존 설정과 바로가기가 자동으로 옮겨지지 않습니다. 전환할 때 기존 확장은 삭제하지 말고 꺼 두세요. 압축을 푼 폴더는 사용 중에 이동하거나 삭제하지 마세요.
 
 [Windows 설치 도우미](https://github.com/lmg3111977/cloudhill-chrome/releases/download/v1.6.0/Cloudhill-Setup.exe)는 위 세 항목의 스토어 페이지를 엽니다. 설치는 Chrome에서 직접 확인합니다. 설치 후 EXE는 삭제해도 됩니다. 서명되지 않은 파일이므로 Windows 경고가 나타날 수 있습니다. [SHA-256 확인 파일](https://github.com/lmg3111977/cloudhill-chrome/releases/download/v1.6.0/SHA256SUMS.txt)과 출처를 확인하세요.
 
